@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Class 10 CBSE Information Technology 402 learning hub with chapters, topic notes, video searches and quizzes.">
+<title>IT 402 | Class 10 Learning Hub</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a30;--panel2:#182440;--text:#edf3ff;--muted:#a9b7d2;--accent:#75a7ff;--accent2:#9c83ff;--line:#293654;--green:#55d6a4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#222b56 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;line-height:1.6}
+a{color:var(--accent)}button,input{font:inherit}.topbar{position:sticky;top:0;z-index:10;background:#0b1020eF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:13px max(5%,calc((100% - 1180px)/2));gap:16px}.brand{font-weight:900;letter-spacing:.4px}.brand span{color:var(--accent)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--muted);font-size:.92rem}nav a:hover{color:white}
+.wrap{width:min(1120px,90%);margin:auto}.hero{padding:74px 0 52px;display:grid;grid-template-columns:1.25fr .75fr;gap:32px;align-items:center}.eyebrow{color:#a9c6ff;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:1.03;margin:12px 0 18px}.grad{background:linear-gradient(90deg,#79b5ff,#b39bff,#68e0c0);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-block;padding:11px 17px;border-radius:12px;background:linear-gradient(110deg,#3978e9,#8366e9);color:white;text-decoration:none;font-weight:750;border:0;cursor:pointer}.btn.secondary{background:var(--panel2);border:1px solid var(--line)}.hero-card{background:linear-gradient(145deg,#1d2b4c,#121a30);border:1px solid #34466d;border-radius:24px;padding:25px;box-shadow:0 25px 80px #0005}.hero-card .big{font-size:3rem}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.stat{background:#ffffff0b;padding:12px;border-radius:13px;text-align:center}.stat b{display:block;font-size:1.45rem}.stat small{color:var(--muted)}
+section{padding:35px 0}.section-head{display:flex;justify-content:space-between;gap:18px;align-items:end;margin-bottom:20px}.section-head h2{font-size:2rem;margin:0}.section-head p{color:var(--muted);margin:4px 0 0}.search{width:min(340px,100%);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;color:white}
+.part-label{color:#a8c1f7;font-size:.78rem;letter-spacing:1.5px;font-weight:800;margin:30px 0 14px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.unit{background:linear-gradient(145deg,var(--panel),#10182b);border:1px solid var(--line);border-radius:18px;overflow:hidden}.unit summary{cursor:pointer;list-style:none;padding:19px;display:flex;gap:15px;align-items:center}.unit summary::-webkit-details-marker{display:none}.num{width:42px;height:42px;border-radius:13px;background:#263b67;color:#bcd3ff;display:grid;place-items:center;font-weight:900;flex:none}.unit-title{font-weight:800}.unit-sub{font-size:.86rem;color:var(--muted)}.arrow{margin-left:auto;color:var(--muted)}.unit-content{padding:0 19px 20px;border-top:1px solid var(--line)}.topic{padding:15px 0;border-bottom:1px solid #293654a6}.topic:last-child{border:0}.topic h4{margin:0 0 6px;font-size:1rem}.topic p{margin:0 0 10px;color:var(--muted);font-size:.91rem}.topic-actions{display:flex;gap:9px;flex-wrap:wrap}.mini{font-size:.82rem;padding:7px 10px;border-radius:9px;text-decoration:none;background:#24385f;color:#dce8ff}.mini.note{background:#1d463e;color:#a8f2d4}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel h3{margin-top:0}.panel p,.panel li{color:var(--muted)}.quiz-q{padding:14px 0;border-bottom:1px solid var(--line)}.quiz-q label{display:block;margin:7px 0;color:var(--muted);cursor:pointer}.quiz-result{font-weight:800;color:var(--green);margin-top:12px}.extra-q{padding:15px 0;border-bottom:1px solid var(--line)}.extra-q label{display:block;margin:7px 0;color:var(--muted);cursor:pointer}.assignment{padding:16px 0;border-bottom:1px solid var(--line)}.assignment h4{margin:0 0 5px}.assignment p{color:var(--muted);margin:5px 0}.assignment small{color:var(--green)}.task-check{margin-right:9px;accent-color:var(--green)}.quiz-toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.quiz-toolbar select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px}
+footer{margin-top:45px;border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}.disclaimer{font-size:.85rem;color:var(--muted);background:#1a2742;border-left:3px solid var(--accent);padding:13px 15px;border-radius:8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:48px}.grid,.two{grid-template-columns:1fr}.topbar{align-items:flex-start;flex-direction:column}nav{gap:12px}.section-head{align-items:flex-start;flex-direction:column}.search{width:100%}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">IT<span>402</span> · LEARNING HUB</div>
+  <nav><a href="#home">Home</a><a href="#chapters">Chapters</a><a href="#quiz">Quiz</a><a href="#assignments">Assignments</a><a href="#about">About</a></nav>
+</header>
+<main>
+<div class="wrap" id="home">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">CBSE · Class X · Subject Code 402</div>
+      <h1>Learn IT.<br><span class="grad">Build your skills.</span></h1>
+      <p>A student-friendly learning hub for Information Technology. Explore all 15 subject chapters and 5 Employability Skills units with topic-wise explanations, video-search links, practical ideas and a quick quiz.</p>
+      <div class="actions"><a class="btn" href="#chapters">Explore all chapters →</a><a class="btn secondary" href="https://cbseacademic.nic.in/web_material/Curriculum27/sec/402-IT-X.pdf" target="_blank" rel="noopener">Official CBSE syllabus ↗</a></div>
+      <div class="stats"><div class="stat"><b>9</b><small>syllabus units</small></div><div class="stat"><b>15</b><small>subject chapters</small></div><div class="stat"><b>5</b><small>employability units</small></div></div>
+    </div>
+    <div class="hero-card"><div class="big">💻</div><h2>Your IT learning space</h2><p>Study a topic, watch a lesson, practise the skill and test what you remember.</p><div class="disclaimer">Video buttons open YouTube search results for the exact topic, so you can choose an appropriate lesson. They are not endorsements of a particular channel.</div></div>
+  </div>
+</div>
+<section id="chapters"><div class="wrap">
+  <div class="section-head"><div><h2>Explore the syllabus</h2><p>Open any unit to see its chapters and topics.</p></div><input id="search" class="search" placeholder="Search chapters or topics…"></div>
+  <div class="part-label">PART A · EMPLOYABILITY SKILLS</div><div class="grid" id="partA"></div>
+  <div class="part-label">PART B · SUBJECT-SPECIFIC SKILLS</div><div class="grid" id="partB"></div>
+</div></section>
+<section id="quiz"><div class="wrap">
+  <div class="section-head"><div><h2>Quick knowledge check</h2><p>Try these sample questions from the subject.</p></div></div>
+  <div class="panel" id="quizBox">
+    <div class="quiz-q"><b>1. Which LibreOffice application is used to create spreadsheets?</b><label><input type="radio" name="q1" value="a"> Writer</label><label><input type="radio" name="q1" value="b"> Calc</label><label><input type="radio" name="q1" value="c"> Base</label></div>
+    <div class="quiz-q"><b>2. What is a primary key used for?</b><label><input type="radio" name="q2" value="a"> To uniquely identify a record</label><label><input type="radio" name="q2" value="b"> To decorate a table</label><label><input type="radio" name="q2" value="c"> To change font size</label></div>
+    <div class="quiz-q"><b>3. Which feature records edits made by reviewers in a document?</b><label><input type="radio" name="q3" value="a"> Crop</label><label><input type="radio" name="q3" value="b"> Goal Seek</label><label><input type="radio" name="q3" value="c"> Track Changes</label></div>
+    <button class="btn" onclick="checkQuiz()">Check my answers</button><div id="result" class="quiz-result" aria-live="polite"></div>
+  </div>
+</div></section>
+<section id="practice"><div class="wrap">
+  <div class="section-head"><div><h2>Practice quiz bank</h2><p>20 extra questions from Writer, Calc, Base, employability skills and workplace safety.</p></div></div>
+  <div class="panel"><div class="quiz-toolbar"><label for="quizTopic">Choose a topic: </label><select id="quizTopic"><option value="all">All topics</option><option value="Writer">Digital Documentation</option><option value="Calc">Electronic Spreadsheet</option><option value="Base">Database Management</option><option value="Employability">Employability Skills</option><option value="Safety">Workplace Safety</option></select><button class="btn" type="button" onclick="startPractice()">New quiz</button></div><div id="practiceQuestions"></div><button class="btn" type="button" onclick="gradePractice()">Submit quiz</button><div id="practiceResult" class="quiz-result" aria-live="polite"></div></div>
+</div></section>
+<section id="assignments"><div class="wrap">
+  <div class="section-head"><div><h2>Assignments and practical activities</h2><p>Complete these activities in your notebook or LibreOffice. Tick each task when you finish it.</p></div></div>
+  <div class="panel" id="assignmentList"></div>
+  <p id="assignmentProgress" class="quiz-result" aria-live="polite"></p>
+</div></section>
+<section id="about"><div class="wrap two">
+  <div class="panel"><h3>About this project</h3><p>This website is a student learning project for CBSE Class 10 Information Technology (402). It is designed to make the syllabus easier to explore through short topic lists, practical learning and video discovery.</p><p><b>Prepared for:</b> IT 402 school project<br><b>School:</b> Meridian High School, Siddipet</p></div>
+  <div class="panel"><h3>How to use this website</h3><ol><li>Open a unit and choose a chapter.</li><li>Read the topic list and practise the skill.</li><li>Select “Find video lesson” to search for a topic-specific video.</li><li>Use the quiz to revise key concepts.</li></ol></div>
+</div></section>
+</main>
+<footer><div class="wrap">IT 402 Learning Hub · Class 10 · Educational project. Always follow your teacher's prescribed textbook and session syllabus. <br>Official curriculum: <a href="https://cbseacademic.nic.in/web_material/Curriculum27/sec/402-IT-X.pdf" target="_blank" rel="noopener">CBSE IT 402 (2026–27)</a>.</div></footer>
+<script>
+const practiceBank=[
+{topic:"Writer",q:"Which feature keeps heading and paragraph formatting consistent?",o:["Styles","Goal Seek","Primary key"],a:0},
+{topic:"Writer",q:"Which feature creates an automatic list of headings and page numbers?",o:["Macro","Table of Contents","Solver"],a:1},
+{topic:"Writer",q:"What does Track Changes help users do?",o:["Record document edits","Calculate totals","Create a database"],a:0},
+{topic:"Writer",q:"Which setting controls how text flows around an image?",o:["Text wrapping","Data type","Subtotal"],a:0},
+{topic:"Calc",q:"Which tool finds an input value needed to reach a target result?",o:["Goal Seek","Track Changes","Form Wizard"],a:0},
+{topic:"Calc",q:"A what-if scenario is used to compare…",o:["Different sets of input values","Different fonts only","Different printer models"],a:0},
+{topic:"Calc",q:"What is a spreadsheet macro useful for?",o:["Automating repeated tasks","Creating page borders","Protecting a room"],a:0},
+{topic:"Calc",q:"Which feature can record edits made by collaborators?",o:["Record Changes","Crop Image","Primary Key"],a:0},
+{topic:"Base",q:"In a database table, a row is commonly called a…",o:["Record","Formula","Slide"],a:0},
+{topic:"Base",q:"What is the main purpose of a primary key?",o:["Uniquely identify each record","Change table colour","Sort pictures"],a:0},
+{topic:"Base",q:"Which Base object is used to retrieve selected data?",o:["Query","Slide transition","Macro recorder"],a:0},
+{topic:"Base",q:"Which object provides a user-friendly way to enter records?",o:["Form","Chart title","Page style"],a:0},
+{topic:"Employability",q:"Which part of the communication cycle responds to a message?",o:["Feedback","Formatting","Hardware"],a:0},
+{topic:"Employability",q:"A useful time-management habit is to…",o:["Prioritise tasks","Ignore deadlines","Avoid planning"],a:0},
+{topic:"Employability",q:"Entrepreneurs are people who…",o:["Identify opportunities and organise resources","Only follow instructions","Never take decisions"],a:0},
+{topic:"Employability",q:"Sustainable development aims to…",o:["Meet present needs while protecting the future","Use resources without limits","Increase waste"],a:0},
+{topic:"Safety",q:"What should you do when you notice a workplace hazard?",o:["Report it through the proper procedure","Ignore it","Hide the warning sign"],a:0},
+{topic:"Safety",q:"Which practice supports good computer ergonomics?",o:["Keep a comfortable posture","Bend wrists awkwardly","Work without breaks"],a:0},
+{topic:"Safety",q:"During an evacuation, you should…",o:["Follow the marked route and instructions","Use lifts without checking","Return for belongings"],a:0},
+{topic:"Safety",q:"Who should provide first aid in an emergency?",o:["A trained person, while help is contacted","Anyone guessing what to do","A person ignoring safety"],a:0}
+];
+const assignments=[
+["Writer: Create a formatted report","Create a 2-page report on an Indian historical monument. Use at least three paragraph styles, a heading hierarchy, one image with text wrapping, and an automatic table of contents.","Submit the ODT file and a short note naming the styles used."],
+["Writer: Review a document","Prepare a one-page notice, turn on Track Changes, make five edits, add two comments, then accept or reject selected changes.","Submit the original and reviewed versions."],
+["Writer: Template design","Create a reusable school-event template with a title, date, headings, page style and footer.","Submit the template and one document made from it."],
+["Calc: Student marks spreadsheet","Create a sheet for 10 fictional students with subject marks, totals, averages and grades using formulas.","Submit the spreadsheet and explain two formulas."],
+["Calc: What-if analysis","Create a monthly budget with income and expenses. Use scenarios to compare a normal month and a savings-focused month.","Submit the spreadsheet and a brief comparison."],
+["Calc: Goal Seek activity","Build a simple sales target sheet and use Goal Seek to find the number of items needed to reach a chosen target.","Submit the sheet and write what input Goal Seek changed."],
+["Calc: Macro exploration","Record a simple macro that applies a consistent format to a practice table. Run it on a second table.","Submit screenshots and describe what the macro automates. Follow your teacher's lab guidance."],
+["Base: Design a library database","Plan a small library database with Books and Members tables. Choose suitable fields and identify a primary key in each table.","Submit a data dictionary and table design."],
+["Base: Relationships","Create two related tables in Base and explain the relationship between them. Use fictional sample records only.","Submit a relationship diagram or screenshot and a short explanation."],
+["Base: Query practice","Create a query that displays selected fields and filters records using a simple criterion.","Submit the query design and explain the criterion."],
+["Base: Form and report","Use Form Wizard to make a data-entry form and Report Wizard to create a clear report from sample data.","Submit the database file and screenshots of the form and report."],
+["Communication skills","Write a short dialogue showing active listening, clear verbal communication and constructive feedback.","Submit the dialogue and label the communication-cycle stages."],
+["Self-management planner","Prepare a one-week study timetable with priorities, realistic breaks and time for revision.","Submit the timetable and a reflection on one improvement you will try."],
+["Entrepreneurship idea","Suggest a small school-community service idea. Describe the need, target users, resources, possible costs and responsible practices.","Submit a one-page idea sheet. Do not spend money or contact customers for this assignment."],
+["Green skills audit","Observe general resource use at home or school and list practical ways to reduce paper, electricity and water waste.","Submit a checklist with five realistic improvement ideas."],
+["Workplace safety poster","Create a poster about safe computer-workstation habits, clean work areas and reporting hazards.","Submit the poster and explain three safety points."],
+["Emergency awareness worksheet","Write the safe steps to follow when an alarm sounds at school, including listening to staff and using the designated evacuation route.","Submit a one-page worksheet based on your school's official instructions."]
+];
+const A=[
+{unit:"Unit 1 · Communication Skills-II",desc:"Communicate clearly and listen actively.",topics:[["Methods of Communication","Verbal, non-verbal and visual communication."],["Verbal Communication","Speaking clearly, tone, vocabulary and effective conversations."],["Non-verbal Communication","Body language, gestures, posture, facial expressions and eye contact."],["Visual Communication","Using signs, symbols, pictures, charts and diagrams."],["Communication Cycle","Sender, message, channel, receiver and feedback."],["Barriers to Effective Communication","Physical, language, cultural and emotional barriers; ways to overcome them."],["Writing Skills","Basic writing skills, sentences, paragraphs and clear messages."]]},
+{unit:"Unit 2 · Self-Management Skills-II",desc:"Build confidence, motivation and healthy work habits.",topics:[["Strength and Weakness Analysis","Recognising personal strengths and areas for improvement."],["Self-Confidence","Positive thinking, self-belief and developing confidence."],["Personal Hygiene","Cleanliness, grooming and healthy daily habits."],["Stress Management","Understanding stress and healthy ways to manage it."],["Time Management","Setting priorities, planning tasks and avoiding procrastination."]]},
+{unit:"Unit 3 · ICT Skills-II",desc:"Use computers and digital tools safely.",topics:[["Basic Computer Operations","Hardware, software, operating systems and basic computer use."],["Computer Care and Maintenance","Safe handling, cleaning, updates and basic troubleshooting."],["File and Folder Management","Creating, naming, copying, moving and organising files."],["Computer Security","Passwords, malware awareness, antivirus and safe digital habits."]]},
+{unit:"Unit 4 · Entrepreneurial Skills-II",desc:"Understand entrepreneurship and business ideas.",topics:[["Entrepreneurship and Society","Meaning, role and importance of entrepreneurship."],["Qualities of a Successful Entrepreneur","Initiative, creativity, confidence, perseverance and decision-making."],["Functions of an Entrepreneur","Identifying opportunities, organising resources and taking responsibility."],["Myths about Entrepreneurship","Common misconceptions and realities of starting an enterprise."],["Entrepreneurship as a Career Option","Opportunities, challenges and responsible business practices."]]},
+{unit:"Unit 5 · Green Skills-II",desc:"Understand sustainability and environmental responsibility.",topics:[["Sustainable Development","Meeting present needs while protecting future generations."],["Our Role in Sustainable Development","Conserving resources and making responsible choices."],["Environmental Challenges","Pollution, climate change, waste and loss of biodiversity."],["Green Economy and Green Jobs","Environment-friendly industries, jobs and practices."]]}
+];
+const B=[
+{unit:"Unit 1 · Digital Documentation (Advanced)",desc:"LibreOffice Writer · Chapters 1–3",chapters:[
+["Chapter 1 · Introduction to Styles",["Styles and style categories: page, paragraph, character, frame, list and table","Styles and Formatting window","Fill Format tool","Create a new style from selection","Create a style using drag and drop","Update styles","Load styles from a template or document","Apply styles consistently"]],
+["Chapter 2 · Working with Images",["Insert images: Insert Image, drag and drop, copy and paste, linking","Resize, crop and delete images","Create drawing objects","Change drawing-object properties","Resize and group drawing objects","Image positioning: arrangement, anchoring and alignment","Text wrapping"]],
+["Chapter 3 · Advanced Features of Writer",["Table of Contents and heading hierarchy","Create, customise, update and delete a Table of Contents","Use built-in, saved and online templates","Create, import, edit, move and export templates","Apply templates to blank documents","Track Changes and prepare documents for review","Record, accept and reject changes","Add and delete comments","Compare documents"]]
+]},
+{unit:"Unit 2 · Electronic Spreadsheet (Advanced)",desc:"LibreOffice Calc · Chapters 4–7",chapters:[
+["Chapter 4 · Analyse Data Using Scenarios and Goal Seek",["Consolidating data from multiple sources","Groups and subtotals","What-if scenarios","What-if analysis tools","Goal Seek and Solver"]],
+["Chapter 5 · Using Macros in Spreadsheet",["Record a macro","Run a macro","Create and organise a simple macro","Pass arguments to a macro","Use arguments as values","Use a macro as a function","Access cells directly","Sort columns using a macro"]],
+["Chapter 6 · Linking Spreadsheet Data",["Set up and organise multiple sheets","Reference cells in other sheets using keyboard and mouse","Reference another document","Create hyperlinks to sheets","Relative and absolute hyperlinks","Create, edit and remove hyperlinks","Link external data","Link registered data sources"]],
+["Chapter 7 · Share and Review a Spreadsheet",["Set up a spreadsheet for sharing","Open and save a shared spreadsheet","Record changes","Add, edit and format comments","View, accept or reject changes","Merge and compare spreadsheets"]]
+]},
+{unit:"Unit 3 · Database Management System",desc:"LibreOffice Base · Chapters 8–12",chapters:[
+["Chapter 8 · Introduction to Database Management System",["Data and information","Databases and DBMS","Advantages of databases","Data models: hierarchical, network and relational","Relational database model","RDBMS terminology: fields, records, tables and keys","Objects of an RDBMS: tables, queries, forms and reports"]],
+["Chapter 9 · Starting with LibreOffice Base",["Introduction to LibreOffice Base and its interface","Data types","Open and create a database","Create tables using Wizard and Design View","Set a primary key","Save a table","Enter, navigate, edit and delete records","Sort table data"]],
+["Chapter 10 · Working with Multiple Tables",["Edit and delete tables","Relationships between tables","One-to-one, one-to-many and many-to-many relationships","Advantages of relating tables","Create and edit relationships","Referential integrity","Field properties"]],
+["Chapter 11 · Queries in Base",["What is a query?","Create queries using the Wizard","Create queries using Design View","Edit a query","Apply criteria to one or multiple fields","Use wildcard searches","Perform calculations using queries"]],
+["Chapter 12 · Forms and Reports",["Forms in Base","Create forms using Form Wizard","Modify forms and use Form Controls toolbar","Enter, search and remove data using forms","Change labels and backgrounds","Create reports using Report Wizard","Insert controls, titles and headings","Insert date and time in reports"]]
+]},
+{unit:"Unit 4 · Maintain Healthy, Safe and Secure Working Environment",desc:"Workplace safety · Chapters 13–15",chapters:[
+["Chapter 13 · Health, Safety and Security at Workplace",["Introduction to workplace health, safety and security","Policies and procedures","Why workplace safety programmes are important","Workplace hazards: physical, electrical, fire and health hazards","Slips, trips and falls","Potential sources of hazards in an organisation","Computer and office-equipment hazards","Handling objects and workplace stress","Working environment and hazard control","Safety guidelines checklist"]],
+["Chapter 14 · Workplace Quality Measures",["Air and water quality monitoring","Guidelines for clean air and clean water","Importance of workplace cleanliness","Office ergonomics","Computer health and safety tips","Musculoskeletal problems and occupational overuse","Eye strain, headaches and stress disorders","Risks associated with laptop use and sleep","Health and safety requirements for computer workstations","Cautions while working on a computer"]],
+["Chapter 15 · Prevent Accidents and Emergencies",["Recognise and identify accidents and emergencies","Get help promptly and appropriately","Follow workplace emergency procedures","Act within your responsibility and authority","Types of accidents: trips, slips, falling goods and moving objects","Respond to accidents and inform a supervisor","Types of emergencies: first aid, electrical safety and evacuation","General evacuation procedures","Fire hazards and fire prevention","Identify materials and ignition sources","First-aid awareness for electrical emergencies","Follow trained responders' instructions"]]
+]}
+];
+function videoLink(topic){return "https://www.youtube.com/results?search_query="+encodeURIComponent("CBSE Class 10 IT 402 "+topic+" tutorial");}
+function renderUnit(item,index,part){let html=`<details class="unit" open><summary><div class="num">${String(index+1).padStart(2,"0")}</div><div><div class="unit-title">${item.unit}</div><div class="unit-sub">${item.desc}</div></div><div class="arrow">⌄</div></summary><div class="unit-content">`;
+if(item.topics){item.topics.forEach(t=>{html+=`<article class="topic"><h4>${t[0]}</h4><p>${t[1]}</p><div class="topic-actions"><a class="mini" target="_blank" rel="noopener" href="${videoLink(t[0])}">▶ Find video lesson</a><a class="mini note" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent("CBSE Class 10 IT 402 "+t[0]+" notes")}">Study notes ↗</a></div></article>`})}
+if(item.chapters){item.chapters.forEach(c=>{html+=`<article class="topic"><h4>${c[0]}</h4><p><b>Topics covered:</b> ${c[1].join(" · ")}</p><div class="topic-actions"><a class="mini" target="_blank" rel="noopener" href="${videoLink(c[0])}">▶ Find chapter video</a><a class="mini note" target="_blank" rel="noopener" href="https://www.google.com/search?q=${encodeURIComponent("CBSE Class 10 IT 402 "+c[0]+" notes")}">Study notes ↗</a></div>${c[1].map(t=>`<div style="font-size:.86rem;color:#a9b7d2;margin:8px 0 0 4px">• ${t} — <a target="_blank" rel="noopener" href="${videoLink(t)}">video</a></div>`).join("")}</article>`})}
+return html+"</div></details>"}
+function draw(){document.getElementById("partA").innerHTML=A.map((x,i)=>renderUnit(x,i,"A")).join("");document.getElementById("partB").innerHTML=B.map((x,i)=>renderUnit(x,i,"B")).join("");}
+draw();
+document.getElementById("search").addEventListener("input",e=>{let q=e.target.value.toLowerCase();document.querySelectorAll(".unit").forEach(u=>{let match=u.textContent.toLowerCase().includes(q);u.style.display=match?"":"none";if(q&&match)u.open=true})});
+let activePractice=[];
+function startPractice(){const topic=document.getElementById("quizTopic").value;let pool=practiceBank.filter(x=>topic==="all"||x.topic===topic);activePractice=pool.slice().sort(()=>Math.random()-.5).slice(0,10);document.getElementById("practiceResult").textContent="";document.getElementById("practiceQuestions").innerHTML=activePractice.map((q,i)=>`<div class="extra-q"><b>${i+1}. ${q.q}</b><div>${q.o.map((v,j)=>`<label><input type="radio" name="practice${i}" value="${j}"> ${v}</label>`).join("")}</div></div>`).join("");}
+function gradePractice(){if(!activePractice.length){startPractice();return}let score=0,answered=0;activePractice.forEach((q,i)=>{let v=document.querySelector(`input[name="practice${i}"]:checked`);if(v){answered++;if(Number(v.value)===q.a)score++}});document.getElementById("practiceResult").textContent=`Your score: ${score}/${activePractice.length}. Answered: ${answered}/${activePractice.length}. ${score===activePractice.length?"Excellent work!":"Review the chapters and try a new quiz."}`}
+function drawAssignments(){document.getElementById("assignmentList").innerHTML=assignments.map((a,i)=>`<div class="assignment"><label><input class="task-check" type="checkbox" onchange="updateAssignmentProgress()"><b>${i+1}. ${a[0]}</b></label><p>${a[1]}</p><small>${a[2]}</small></div>`).join("");updateAssignmentProgress()}
+function updateAssignmentProgress(){let boxes=[...document.querySelectorAll(".task-check")],done=boxes.filter(x=>x.checked).length;document.getElementById("assignmentProgress").textContent=`Assignments completed: ${done} of ${boxes.length}`}
+startPractice();drawAssignments();
+function checkQuiz(){let answers={q1:"b",q2:"a",q3:"c"},score=0;for(let k in answers){let v=document.querySelector('input[name="'+k+'"]:checked');if(v&&v.value===answers[k])score++}document.getElementById("result").textContent="You scored "+score+" out of 3. "+(score===3?"Excellent work!":"Keep practising and try again!")}
+</script>
+</body></html>
